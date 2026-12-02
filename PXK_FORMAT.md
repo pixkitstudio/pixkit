@@ -2,8 +2,6 @@
 
 Pixkit saves projects as plain UTF-8 JSON files with a .pxk extension. Nothing is encrypted or locked behind a proprietary container. You can open any .pxk file in a text editor or read its contents with a short script in Python, Node.js, or Rust.
 
----
-
 ## File Structure
 
 A saved .pxk file contains these top-level fields:
@@ -25,8 +23,6 @@ A saved .pxk file contains these top-level fields:
 - name: Project filename.
 - scene: Camera position/zoom, canvas objects (sprites, tilemaps, 3D models, references, notes, palettes, symbols, groups), layer trees, animation frames, tags, and palette data.
 - cels: Dictionary mapping cel keys to Base64-encoded PCEL binary buffers.
-
----
 
 ## Binary PCEL Layout
 
