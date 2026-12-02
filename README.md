@@ -4,6 +4,13 @@
 
 Create sprites, build animations, design game environments, and manage your assets in a single workspace.
 
+[![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11%20(64--bit)-35352F?style=flat-square)](https://github.com/pixkitstudio/pixkit/releases)
+[![Release](https://img.shields.io/github/v/release/pixkitstudio/pixkit?style=flat-square&color=6E967A)](https://github.com/pixkitstudio/pixkit/releases)
+[![License](https://img.shields.io/badge/License-Freeware%20(Proprietary)-A18A68?style=flat-square)](LICENSE)
+[![Website](https://img.shields.io/badge/Website-pixkit.co-6E8898?style=flat-square)](https://pixkit.co/)
+
+[Download for Windows](https://github.com/pixkitstudio/pixkit/releases) · [Official Website](https://pixkit.co/) · [Report an Issue](https://github.com/pixkitstudio/pixkit/issues)
+
 ## Free to Use
 
 Pixkit is completely free to use. All features are available without subscriptions or paid upgrades.
