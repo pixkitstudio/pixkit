@@ -1,5 +1,3 @@
-<div align="center">
-
 # Pixkit
 
 ### Infinite Pixel Art, Sprite Animation, Tilemap, Quick VFX & 3D Voxel Workspace
@@ -12,8 +10,6 @@
 [![Website](https://img.shields.io/badge/Website-pixkit.co-6E8898?style=flat-square)](https://pixkit.co/)
 
 [Download for Windows](https://github.com/pixkitstudio/pixkit/releases) · [Official Website](https://pixkit.co/) · [Report an Issue](https://github.com/pixkitstudio/pixkit/issues)
-
-</div>
 
 ---
 
