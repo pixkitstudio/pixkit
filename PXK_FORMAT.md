@@ -45,8 +45,6 @@ Key naming inside cels:
 - Tilemap tile: objectId:tile_tileId
 - Asset library / reference image: __assets__:celKey / __references__:celKey
 
----
-
 ## Reading Pixel Data in Python
 
     import base64, json, struct, zlib
