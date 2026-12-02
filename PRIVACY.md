@@ -2,8 +2,6 @@
 
 Pixkit is an offline-first Windows desktop app. You do not need an account to use it, and your artwork stays on your computer.
 
----
-
 ## Local Storage
 
 When you work in Pixkit, all files stay on your machine:
@@ -12,8 +10,6 @@ When you work in Pixkit, all files stay on your machine:
 - Autosave and crash recovery data are kept under %LOCALAPPDATA%\com.pixkit.workspace\ (workspace_storage, recovery, and local error logs). Recovery snapshots are removed after a clean save or exit.
 - If you connect an itch.io account in the Publishing Manager, your API token is encrypted using Windows DPAPI (CryptProtectData) and never stored in plain text.
 
----
-
 ## Network Connections
 
 Pixkit works fully offline. It only makes outbound HTTPS requests in three situations:
@@ -21,8 +17,6 @@ Pixkit works fully offline. It only makes outbound HTTPS requests in three situa
 1. Software Updates (api.github.com / github.com) — checks pixkitstudio/pixkit releases when you click Help -> Check for Updates, or once at startup if enabled in Preferences. Installers are verified with SHA-256 before running.
 2. itch.io Publishing (api.itch.io / broth.itch.zone) — only active when you manually configure and trigger publishing or Butler setup inside the Publishing Manager.
 3. Optional Usage Analytics (eu.i.posthog.com) — disabled by default and never loaded unless you explicitly opt in.
-
----
 
 ## Optional Usage Analytics & Crash Diagnostics
 
@@ -37,8 +31,6 @@ When enabled, Pixkit only sends:
 Pixkit never collects pixel buffers, layers, palettes, 3D models, exported files, project names, filenames, local paths, names, emails, IP addresses, MAC addresses, hardware serials, keystrokes, text notes, screenshots, or session recordings.
 
 You can read the filtering code directly in [privacySanitizer.ts](transparency/privacySanitizer.ts).
-
----
 
 ## App Permissions
 
